@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu cesta - Voltrix</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="../index.html">Vol<span>trix</span></a>
+       <a class="enlace-cesta" href="cesta.html">Cesta (<span id="contador">0</span>)</a>
+    </header>
+    <nav>
+        <a href="procesadores.html">Procesadores</a>
+        <a href="contacto.html">Contáctanos</a>
+    </nav>
+    <main>
+        <h1>Tu cesta</h1>
+        <p class="aviso" id="confirmación" role="status" hidden>¡Gracias! Pedido simulado correctamente.</p>
+        <div class="cesta">
+            <div id="lineas"></div>
+            <aside class="resumen">
+                <h2>Resumen del pedido</h2>
+                <p>Envío: Gratis</p>
+                <p>Total: <strong id="total">0 €</strong></p>
+                <button id="comprar">Finaliza la compra</button>
+                <p><a href="procesadores.html">Continua comprando</a></p>
+            </aside>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Voltrix · Página de prácticas</p>
+    </footer>
+    <script src="../js/tienda.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - Voltrix</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="../index.html">Vol<span>trix</span></a>
+        <a class="enlace-cesta" href="cesta.html">Cesta (<span id="contador">0</span>)</a>
+    </header>
+    <nav>
+        <a href="procesadores.html">Procesadores</a>
+        <a href="contacto.html">Contáctanos</a>
+    </nav>
+    <main>
+        <h1>Contáctanos</h1>
+        <p>¿Tienes alguna duda sobre un producto o pedido? Escríbenos.</p>
+        <form id="contacto">
+            <fieldset>
+                <legend>Tus datos</legend>
+                <label for="nombre">Nombre y apellidos</label>
+                <input id="nombre" required>
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" required>
+                <label for="telefon">Teléfono (opcional)</label>
+                <input type="tel" id="telefon" pattern="[0-9]{9}" placeholder="9 dígitos">
+            </fieldset>
+            <fieldset>
+                <legend>Tu consulta</legend>
+                <label for="motivo">Motivo del contacto</label>
+                <select id="motivo" required>
+                    <option value="">Elige un motivo</option>
+                    <option>Duda sobre un producto</option>
+                    <option>Estado de una orden</option>
+                    <option>Devolución o garantía</option>
+                </select>
+                <label for="pedido">Número de comanda (opcional)</label>
+                <input id="pedido" placeholder="Por ejemplo: VX-12345">
+                <span>¿Como prefieres que te contestemos?</span>
+                <label><input type="radio" name="via" checked> Por correo</label>
+                <label><input type="radio" name="via"> Por teléfono</label>
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="5" required></textarea>
+            </fieldset>
+            <label><input type="checkbox" required> He leído y acepto la política de privacidad.</label>
+            <div class="accions">
+                <button type="reset" class="secundario">Borrar todo</button>
+                <button type="submit">Envia el mensaje</button>
+            </div>
+            <p class="aviso" id="enviado" role="status" hidden>Mensaje validado. Es una simulación: no se ha enviado.</p>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 Voltrix · Página de prácticas</p>
+    </footer>
+    <script src="../js/tienda.js"></script>
+</body>
+</html>
